@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.3.17] - Unreleased
+## [1.3.17] - 2026-11-30
 [1.3.17]: https://github.com/Smile-SA/magento2-module-custom-entity/compare/1.3.16...1.3.17
 
 - Supported platforms: Magento 2.4.4 and 2.4.5 only, PHP 8.1

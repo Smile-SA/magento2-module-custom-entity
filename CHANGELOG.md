@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.1] - Unreleased
+[1.4.1]: https://github.com/Smile-SA/magento2-module-custom-entity/compare/1.4.0...1.4.1
+
+- Require `smile/module-scoped-eav ^1.4` (previously `^1.3.10`): 1.4.0 fixes the save of a scoped EAV attribute on Magento 2.4.7 and later
+
 ## [1.4.0] - 2026-11-30
 [1.4.0]: https://github.com/Smile-SA/magento2-module-custom-entity/compare/1.3.16...1.4.0
 
